@@ -168,7 +168,7 @@ describe("blog utilities", () => {
     });
 
     it("orders posts on the same date by part", () => {
-      expect(getPostsInSeries("agentic-coding").map((post) => post.part)).toEqual([1, 2, 3, 4, 5]);
+      expect(getPostsInSeries("agentic-coding").map((post) => post.part)).toEqual([1, 2, 3, 4, 5, 6]);
     });
 
     it("counts posts and work in progress", () => {
